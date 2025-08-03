@@ -1,0 +1,301 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #F2D1FF;
+    color: #080808;
+}
+#header{
+    width:100%;
+    padding: 20px 0;
+}
+.container{
+    padding: 10px 10%;
+}
+
+nav{
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.logo{
+    width:140px;
+    
+}
+
+nav ul li{
+    display:inline-block;
+    list-style:none;
+    margin:10px 20px;
+}
+
+nav ul li a{
+    color: #080808;
+    text-decoration: none;
+    font-size: 18px;
+    position:relative;
+}
+
+nav ul li a::after{
+    content: '';
+    width: 0%;
+    height: 3px;
+    background: #5D0A80;
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    transition:0.5s;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+/*--------------about-------------------*/
+
+#about{
+    padding:80px 0;
+    color:#5D0A80;
+}
+#about p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.about-text-box {
+    background-color: transparent;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: #080808;
+}
+.row{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+.about-col-1{
+    flex-basis:35%;
+}
+.about-col-1 img{
+    width:100%;
+    border-radius:15px;
+}
+.about-col-2{
+    flex-basis:60%;
+}
+.sub-title{
+    font-size:60px;
+    font-weight:600;
+    color:#5D0A80;
+    
+}
+
+/*--------------------papers----------------*/
+.research-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.section-description {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+.section-title {
+  font-size: 60px;
+  color: #5D0A80;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.paper-card {
+  display: flex;
+  background-color: #d9c4e4;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  align-items: center;
+  gap: 20px;
+}
+
+.paper-image img {
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.paper-details {
+  flex: 1;
+  color: #5D0A80;
+  text-align: left;
+}
+
+.paper-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.paper-link {
+  color: #7738D9;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.paper-tags .tag {
+  display: inline-block;
+  background: #cbb2ff;
+  color: #222;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.paper-description {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+
+#articles {
+    padding: 80px 0;
+    color: #080808;
+}
+
+.articles-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.article-card {
+    background: white;
+    border: 2px solid #5D0A80;
+    border-radius: 12px;
+    padding: 20px;
+    width: calc(50% - 20px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.article-card:hover {
+    transform: translateY(-5px);
+}
+
+.article-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.article-card h3 {
+    font-size: 18px;
+    color: #080808;
+    margin-bottom: 10px;
+}
+
+.article-card a {
+    text-decoration: none;
+    color: #080808;
+}
+.article-card p a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #7738D9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.article-card p a:hover {
+    color: #5D0A80;
+    text-decoration: underline;
+}
+#resume {
+    padding: 80px 0;
+    color: #080808;
+}
+
+.resume-content {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.resume-image {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.resume-download {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #5D0A80;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.download-btn:hover {
+    background-color: #7738D9;
+}
+
+#contact {
+    background-color: #F2D1FF;
+    color: #080808;
+    padding: 80px 0;
+    text-align: center;
+}
+
+#contact .sub-title {
+    color: #5D0A80;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    font-size: 16px;
+}
+
+.contact-info p {
+    margin: 6px 0;
+    color: #080808;
+}
+
+.contact-info a {
+    color: #7738D9;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+
